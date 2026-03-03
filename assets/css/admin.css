@@ -1,0 +1,88 @@
+@import url("./pelanggan.css");
+
+/* ================= ADMIN DASHBOARD ================= */
+
+/* Bikin container admin lebih lebar */
+.container{
+  max-width: 1300px;
+}
+
+/* GRID DASHBOARD */
+.dashboard-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:24px;
+  margin-top:24px;
+}
+
+@media(max-width:1000px){
+  .dashboard-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+/* CARD STATISTIK */
+.dashboard-card{
+  background:#fff;
+  border-radius:20px;
+  padding:28px;
+  box-shadow:0 16px 40px rgba(0,0,0,.08);
+  min-height:140px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+/* Judul card */
+.dashboard-card h3{
+  margin:0;
+  font-size:18px;
+  color:#7c2d12;
+  font-weight:800;
+}
+
+/* Angka besar */
+.dashboard-card .count{
+  font-size:42px;
+  font-weight:900;
+  color:#c2410c;
+  margin-top:10px;
+}
+
+/* ================= AKSI CEPAT ================= */
+.quick-action{
+  margin-top:32px;
+}
+
+.quick-action .card{
+  padding:28px;
+}
+
+.quick-action h3{
+  margin-top:0;
+  font-size:20px;
+  font-weight:900;
+  color:#7c2d12;
+}
+
+.quick-action .actions{
+  margin-top:18px;
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+}
+
+.quick-action .btn{
+  font-size:16px;
+  padding:12px 22px;
+}
+
+/* ================= ADMIN TOPBAR ================= */
+.topbar{
+  background: linear-gradient(135deg, #9a3412, #7c2d12);
+}
+
+.nav{
+  background:#7c2d12;
+}
